@@ -25,4 +25,4 @@
 Ready to optimize your tap-to-earn strategy? Head over to the official releases page to download the latest version of the application:
 
 👉 **[Download from Releases](../../releases)**
-                             
+                              
